@@ -15,13 +15,18 @@
     <style></style>
 </head>
 
-<body>
+<body id="top">
     <div class="container">
         <header class="site-header">
-            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="Логотип BMW" width="50"
-                height="50" class="logo">
-            <h1>BMW - driving pleasure </h1>
-            <nav aria-label="Головне меню сайту">
+            <a class="brand" href="#top" aria-label="BMW — на початок сторінки">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/BMW.svg" alt="" width="50"
+                    height="50" class="logo">
+                <h1>BMW - driving pleasure</h1>
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" aria-label="Відкрити меню">
+                <span></span><span></span><span></span>
+            </button>
+            <nav id="primary-navigation" aria-label="Головне меню сайту">
                 <ul class="nav">
                     <li><a href="#history">Історія</a></li>
                     <li><a href="#models">Моделі</a></li>
